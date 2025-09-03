@@ -139,6 +139,12 @@ open class FSPagerView: UIView,UICollectionViewDataSource,UICollectionViewDelega
         set { self.collectionView.isScrollEnabled = newValue }
         get { return self.collectionView.isScrollEnabled }
     }
+
+    @IBInspectable
+    open var isPagingEnabled: Bool {
+        set { self.collectionView.isPagingEnabled = newValue }
+        get { return self.collectionView.isPagingEnabled }
+    }
     
     /// A Boolean value that controls whether the pager view bounces past the edge of content and back again.
     @IBInspectable
